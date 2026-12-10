@@ -32,34 +32,34 @@ cextrun = 'executor.runner:run_executor'
 
 [tool.poetry.dependencies]
 python = ">=3.10,<4"
-chardet = "3.*"
+chardet = ">=3,<8"
 connect-openapi-client = ">=25.4"
-connect-reports-core = "26.*"
-lxml = "4.*"
+connect-reports-core = ">=26,<46"
+lxml = ">=4,<7"
 openpyxl = "3.*"
 requests = "2.*"
-urllib3 = "<2"
+urllib3 = "<3"
 
 [tool.poetry.group.test.dependencies]
-pytest = ">=6.1.2,<8"
-pytest-cov = ">=2.10.1,<5"
+pytest = ">=6.1.2,<9"
+pytest-cov = ">=2.10.1,<6"
 pytest-mock = "^3.3.1"
-coverage = {extras = ["toml"], version = ">=5.3,<7"}
+coverage = {extras = ["toml"], version = ">=5.3,<8"}
 flake8 = ">=3.8,<6"
-flake8-bugbear = ">=20,<23"
+flake8-bugbear = ">=20,<24"
 flake8-cognitive-complexity = "^0.1"
-flake8-commas = "~2.1"
+flake8-commas = ">=2.1,<4.1"
 flake8-future-import = "~0.4"
-flake8-broken-line = ">=0.3,<0.7"
+flake8-broken-line = ">=0.3,<1.1"
 flake8-pyproject = "^1.2.2"
 ipdb = "0.*"
 ipython = "^8.10.0"
-jsonschema = "3.*"
+jsonschema = ">=3,<5"
 pdbpp = "0.*"
-pyfakefs ="4.*"
-pytest-randomly = "3.*"
+pyfakefs =">=4,<7"
+pytest-randomly = ">=3,<6"
 responses = "0.*"
-flake8-isort = "^6.0.0"
+flake8-isort = ">=6,<8"
 
 [build-system]
 requires = ["poetry-core>=1.0.0"]
