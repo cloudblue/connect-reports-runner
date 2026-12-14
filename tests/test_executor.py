@@ -58,7 +58,6 @@ def test_execute_report_v1(
         method='POST',
         url='https://localhost/public/v1/reporting/reports/REC-000-000-0000-000000/progress',
         status=204,
-        json={},
     )
     mocked_responses.add(
         method='POST',
@@ -70,7 +69,6 @@ def test_execute_report_v1(
         method='POST',
         url='https://localhost/public/v1/reporting/reports/REC-000-000-0000-000000/upload',
         status=204,
-        json={},
     )
 
     executor.executor.start()
@@ -124,7 +122,6 @@ def test_execute_report_v2(
         method='POST',
         url='https://localhost/public/v1/reporting/reports/REC-000-000-0000-000000/progress',
         status=204,
-        json={},
     )
     mocked_responses.add(
         method='POST',
@@ -136,7 +133,6 @@ def test_execute_report_v2(
         method='POST',
         url='https://localhost/public/v1/reporting/reports/REC-000-000-0000-000000/upload',
         status=204,
-        json={},
     )
 
     executor.executor.start()
@@ -198,7 +194,6 @@ def test_execute_report_v2_async(
         method='POST',
         url='https://localhost/public/v1/reporting/reports/REC-000-000-0000-000000/progress',
         status=204,
-        json={},
     )
     mocked_responses.add(
         method='POST',
@@ -210,7 +205,6 @@ def test_execute_report_v2_async(
         method='POST',
         url='https://localhost/public/v1/reporting/reports/REC-000-000-0000-000000/upload',
         status=204,
-        json={},
     )
 
     executor.executor.start()
@@ -348,7 +342,6 @@ def test_execute_report_upload_error(
         method='POST',
         url='https://localhost/public/v1/reporting/reports/REC-000-000-0000-000000/progress',
         status=204,
-        json={},
     )
     mocked_responses.add(
         method='POST',
