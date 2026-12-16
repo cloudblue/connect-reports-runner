@@ -113,7 +113,6 @@ def test_upload_file(mocked_responses, fs):
         method='POST',
         url='https://localhost/public/v1/reporting/reports/REC-000-000-0000-000000/upload',
         status=204,
-        json={},
     )
     import os
     import tempfile
