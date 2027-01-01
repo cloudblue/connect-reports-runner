@@ -42,7 +42,7 @@ urllib3 = "<3"
 
 [tool.poetry.group.test.dependencies]
 pytest = ">=6.1.2,<9"
-pytest-cov = ">=2.10.1,<6"
+pytest-cov = ">=2.10.1,<8"
 pytest-mock = "^3.3.1"
 coverage = {extras = ["toml"], version = ">=5.3,<8"}
 flake8 = ">=3.8,<6"
