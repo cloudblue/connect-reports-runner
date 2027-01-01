@@ -32,7 +32,7 @@ cextrun = 'executor.runner:run_executor'
 
 [tool.poetry.dependencies]
 python = ">=3.10,<4"
-chardet = "3.*"
+chardet = ">=3,<8"
 connect-openapi-client = ">=25.4"
 connect-reports-core = "26.*"
 lxml = ">=4,<7"
