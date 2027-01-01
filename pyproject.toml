@@ -34,7 +34,7 @@ cextrun = 'executor.runner:run_executor'
 python = ">=3.10,<4"
 chardet = "3.*"
 connect-openapi-client = ">=25.4"
-connect-reports-core = "26.*"
+connect-reports-core = ">=26,<46"
 lxml = ">=4,<7"
 openpyxl = "3.*"
 requests = "2.*"

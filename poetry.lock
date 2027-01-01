@@ -677,26 +677,26 @@ responses = ">=0.14.0,<1"
 
 [[package]]
 name = "connect-reports-core"
-version = "26.0.0"
+version = "45.0"
 description = "Connect Reports Core"
 optional = false
-python-versions = ">=3.8,<4.0"
+python-versions = "<4,>=3.10"
 groups = ["main"]
 files = [
-    {file = "connect-reports-core-26.0.0.tar.gz", hash = "sha256:01c2be9e315dd9bbd3db21d0e588f79e6a764800c14cf4fa7dbc6ff8efaeced6"},
-    {file = "connect_reports_core-26.0.0-py3-none-any.whl", hash = "sha256:7c8911b0efb4ec94d81299e36ca45e2fcda31e393174a9da0b6f2cfcb204bb89"},
+    {file = "connect_reports_core-45.0-py3-none-any.whl", hash = "sha256:6e58b84a6f2ba90943025873a97bb8fdcbf0f62b5138f9e11a7efe180d0b11e1"},
+    {file = "connect_reports_core-45.0.tar.gz", hash = "sha256:4faacaf807d9a2fc286be98f7feeae5544c30c9cc0821e652055ff2263b35a7b"},
 ]
 
 [package.dependencies]
 Jinja2 = ">=2,<4"
-jsonschema = ">=3.2.0,<4.0.0"
+jsonschema = ">=3,<5"
 kaleido = "0.2.1"
 lxml = ">=4.9"
 openpyxl = ">=2.5.14"
-orjson = ">=3.5.2,<4.0.0"
-plotly = ">=5.3.0,<6.0.0"
-pytz = ">=2022"
-WeasyPrint = ">=53.4,<54.0"
+orjson = ">=3.5.2,<4"
+plotly = ">=5.9.0,<6"
+pytz = "*"
+WeasyPrint = ">=70,<71"
 
 [[package]]
 name = "coverage"
@@ -1418,28 +1418,6 @@ files = [
     {file = "h11-0.16.0-py3-none-any.whl", hash = "sha256:63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86"},
     {file = "h11-0.16.0.tar.gz", hash = "sha256:4e35b956cf45792e4caa5885e69fba00bdbc6ffafbfa020300e549b208ee5ff1"},
 ]
-
-[[package]]
-name = "html5lib"
-version = "1.1"
-description = "HTML parser based on the WHATWG HTML specification"
-optional = false
-python-versions = ">=2.7, !=3.0.*, !=3.1.*, !=3.2.*, !=3.3.*, !=3.4.*"
-groups = ["main"]
-files = [
-    {file = "html5lib-1.1-py2.py3-none-any.whl", hash = "sha256:0d78f8fde1c230e99fe37986a60526d7049ed4bf8a9fadbad5f00e22e58e041d"},
-    {file = "html5lib-1.1.tar.gz", hash = "sha256:b2e5b40261e20f354d198eae92afc10d750afb487ed5e50f9c4eaf07c184146f"},
-]
-
-[package.dependencies]
-six = ">=1.9"
-webencodings = "*"
-
-[package.extras]
-all = ["chardet (>=2.2)", "genshi", "lxml ; platform_python_implementation == \"CPython\""]
-chardet = ["chardet (>=2.2)"]
-genshi = ["genshi"]
-lxml = ["lxml ; platform_python_implementation == \"CPython\""]
 
 [[package]]
 name = "httpcore"
@@ -3116,6 +3094,25 @@ doc = ["furo", "sphinx"]
 test = ["pytest", "ruff"]
 
 [[package]]
+name = "tinyhtml5"
+version = "2.1.0"
+description = "HTML parser based on the WHATWG HTML specification"
+optional = false
+python-versions = ">=3.10"
+groups = ["main"]
+files = [
+    {file = "tinyhtml5-2.1.0-py3-none-any.whl", hash = "sha256:6e11cfff38515834268daf89d5f85bbde0b6dd02e8d9e212d1385c2289b89f0a"},
+    {file = "tinyhtml5-2.1.0.tar.gz", hash = "sha256:60a50ec3d938a37e491efa01af895853060943dcebb5627de5b10d188b338a67"},
+]
+
+[package.dependencies]
+webencodings = ">=0.5.1"
+
+[package.extras]
+doc = ["sphinx", "sphinx_rtd_theme"]
+test = ["pytest", "ruff"]
+
+[[package]]
 name = "tomli"
 version = "2.5.0"
 description = "A lil' TOML parser"
@@ -3294,29 +3291,29 @@ files = [
 
 [[package]]
 name = "weasyprint"
-version = "53.4"
+version = "70.0"
 description = "The Awesome Document Factory"
 optional = false
-python-versions = ">=3.6"
+python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "weasyprint-53.4-py3-none-any.whl", hash = "sha256:a48872d9ec4ba41bc09fec789fb1b5595aef005d1544060f4f255e1f20708852"},
-    {file = "weasyprint-53.4.tar.gz", hash = "sha256:10ccb17d55c73096bdf1edd3efe58cb855b07e4c307d9bad4ebc9a3f13ff4580"},
+    {file = "weasyprint-70.0-py3-none-any.whl", hash = "sha256:5043e55e38d2a2af2b2b871e869697b1f65dad5f8b4a3677961d04ceacf9c5fe"},
+    {file = "weasyprint-70.0.tar.gz", hash = "sha256:c263abf0e86c747b12af678b67f85f4abbfb97d18a20503031e7ba94e4b8cf8c"},
 ]
 
 [package.dependencies]
 cffi = ">=0.6"
-cssselect2 = ">=0.1"
-fonttools = {version = ">=4.0.0", extras = ["woff"]}
-html5lib = ">=1.0.1"
-Pillow = ">=4.0.0"
-pydyf = ">=0.0.3"
+cssselect2 = ">=0.8.0"
+fonttools = {version = ">=4.59.2", extras = ["woff"]}
+Pillow = ">=9.1.0"
+pydyf = ">=0.11.0"
 Pyphen = ">=0.9.1"
-tinycss2 = ">=1.0.0"
+tinycss2 = ">=1.5.0"
+tinyhtml5 = ">=2.0.0b1"
 
 [package.extras]
-doc = ["sphinx", "sphinx_rtd_theme"]
-test = ["coverage[toml]", "pytest", "pytest-cov", "pytest-flake8", "pytest-isort"]
+doc = ["furo", "sphinx"]
+test = ["Pillow (>=12.1.0)", "pytest", "ruff"]
 
 [[package]]
 name = "webencodings"
@@ -3383,4 +3380,4 @@ test = ["pytest"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.10,<4"
-content-hash = "62190a07917b3e090496fcaf4e586bbe2f9011530b4253c3575d074ab0a153cf"
+content-hash = "3c565a73c811173f3dbb1ab8f6e1355fae0e10a43dfa820714a0508f3acc7a1b"
